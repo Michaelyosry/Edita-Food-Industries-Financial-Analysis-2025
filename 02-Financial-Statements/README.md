@@ -5,4 +5,4 @@ This folder contains the historical consolidated financial statements of Edita F
 ## Contents
 
 - `Financial-Statements-2022-2025.xlsx` – Historical financial statements.
-- `Annual-Reports-and-Sources.md` – References to the company's annual reports and source documents.
+- `Annual-Reports-and-Sources.pdf` – References to the company's annual reports and source documents.
