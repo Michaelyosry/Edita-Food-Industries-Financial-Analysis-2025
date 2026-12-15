@@ -1,4 +1,4 @@
-# 02 – Financial Statements
+# 01 – Financial Statements
 
 This folder contains the historical consolidated financial statements of Edita Food Industries S.A.E. for FY2022–FY2025.
 
